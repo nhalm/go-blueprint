@@ -143,7 +143,8 @@ mkdir -p cmd/myapp \
 # 5. Write your first migration, schema.sql, one skimatik query file, and
 #    config struct. See DATABASE.md + CONFIG.md.
 
-# 6. Start DB and generate
+# 6. Start DB and generate — `make setup` starts Postgres (docker compose),
+#    applies migrations and runs code generation (skimatik + go generate).
 cp .env.example .env   # fill in DATABASE_URL
 make setup             # runs install-tools + generate
 make run
